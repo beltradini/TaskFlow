@@ -1,0 +1,10 @@
+included:
+  - TaskFlow
+  - TaskFlowTests
+  - TaskFlowUITests
+
+excluded:
+  - .build
+  - build
+  - DerivedData
+  - TaskFlow.xcodeproj

@@ -8,12 +8,18 @@
 import Testing
 @testable import TaskFlow
 
-struct TaskFlowTests {
+@MainActor
+struct TaskListViewModelTests {
 
-    @Test func example() async throws {
-        // Write your test here and use APIs like `#expect(...)` to check expected conditions.
-        // Swift Testing Documentation
-        // https://developer.apple.com/documentation/testing
+    @Test 
+    func addTaskIncreasesTaskCount() {
+        let viewModel = TaskListViewModel()
+
+        let task = TaskItem(title: "Test Task", count: "1", description: "This is a test task.", priority: .medium, category: .personal)
+
+        viewModel.addTask(task)
+
+        #expect(viewModel.tasks.count == 1)
+        #expect(viewModel.tasks.first?.title == "Test Task")
     }
-
 }

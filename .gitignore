@@ -1,0 +1,16 @@
+# Xcode
+DerivedData/
+build/
+buildServer.json
+xcuserdata/
+*.xcuserstate
+*.xccheckout
+*.moved-aside
+*.hmap
+
+# Swift Package Manager
+.build/
+Packages/
+
+# macOS
+.DS_Store
